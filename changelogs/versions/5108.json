@@ -1,0 +1,20 @@
+{ 
+    "changelogs": [ 
+        {
+            "text": "Better Cosmetic Category",
+            "type": 0
+        },
+        {
+            "text": "Better Cape System",
+            "type": 0
+        },
+        {
+            "text": "Linux Compatibility!",
+            "type": 0
+        },
+        {
+            "text": "Websocket System",
+            "type": 1
+        }
+    ]
+}
